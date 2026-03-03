@@ -1,0 +1,11 @@
+{
+  "name": "advantacode/vendor-lock",
+  "description": "Minimal repo to lock AdvantaCode vendor namespace for Composer",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "AdvantaCode\\VendorLock\\": "src/"
+    }
+  }
+}
